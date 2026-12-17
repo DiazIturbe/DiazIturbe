@@ -70,7 +70,13 @@ At INAI, I coordinated multidisciplinary work on transparency services and contr
 
 ## Technology
 
-Python · SQL · Pandas · Streamlit · Tableau · Power BI · Unity · C# · Git
+**Data & Automation** · Python · SQL · Pandas · Streamlit
+
+**Analytics & Visualization** · Tableau · Power BI
+
+**Digital Development** · Unity · C# · Git · GitHub
+
+**Learning** · Azure Data Engineering · ArcGIS
 
 ## Connect
 
