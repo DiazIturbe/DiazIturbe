@@ -1,89 +1,77 @@
-# Diego Díaz Iturbe
+<div align="center">
 
-### Data Analytics · Automation · Cloud · GIS
+<img src="./profile-banner.jpeg" alt="Diego Díaz Iturbe — Business Transformation, Data & Analytics, Digital Innovation" width="100%">
 
-I enjoy solving operational problems by combining data analytics, automation, and visualization into practical decision-support systems.
+</div>
 
-My work focuses on transforming complex operational data into solutions that improve planning, reporting, and decision-making across operations and business environments.
+I connect strategic planning, public policy and operational analytics to build practical decision-support tools. My experience spans transparency services at Mexico’s INAI, retail operations and digital innovation.
 
-<br>
-
-## Selected Work
-
-### Store Performance Reporting Platform
-
-Transforms Tableau exports into executive-ready KPI reports, interactive dashboards, and automated business insights.
-
-*Python · Streamlit · Pandas · HTML · Tableau*
-
-<br>
-
-### POS Option Count Automation
-
-Automates retail inventory verification through barcode reconciliation, exception reporting, and Excel automation.
-
-*Python · Streamlit · Pandas · Excel*
-
-<br>
-
-### Retail Digital Twin
-
-Interactive Unity-based digital twin designed for merchandising, operational planning, and retail visualization.
-
-*Unity · C# · Python · Data Integration*
-
-<br>
-
-### HVAC Analytics Capstone
-
-Award-winning analytics platform developed with Langara College and Prism Engineering for building performance monitoring and predictive analytics.
-
-*Python · Machine Learning · Tableau*
-
-<br>
-
-## Technology
-
-**Programming & Data**
-
-Python · SQL · Pandas · Streamlit
-
-**Analytics & Visualization**
-
-Tableau · Power BI
-
-**Development**
-
-Git · GitHub · Unity
-
-**Currently Expanding Expertise**
-
-Azure · ArcGIS · Data Engineering
-
-<br>
-
-## Current Focus
-
-- Decision-Support Systems
-- Operational Analytics
-- Azure Data Engineering
-- GIS & Spatial Analytics
-- Process Automation
-
-<br>
-
-## Connect
-
-**Portfolio**
-
-https://impactomex.wixsite.com/eportfolio
-
-**LinkedIn**
-
-https://www.linkedin.com/in/diaziturbe
-
-<br>
+[Portfolio](https://impactomex.wixsite.com/eportfolio) · [LinkedIn](https://www.linkedin.com/in/diaziturbe) · Vancouver, BC
 
 ---
 
-*Transforming operational data into practical solutions through analytics, automation, and visualization.*
+## Flagship project
+
+### Retail Digital Twin Platform
+
+<img src="./retail-digital-twin-hero.png" alt="Illustration of a retail store transitioning into a spatial digital twin" width="100%">
+
+**How can store teams visualize merchandising decisions before changing the physical floor?**
+
+An interactive Unity WebGL prototype connecting product and location metadata to a navigable 3D store. Teams can search for products, highlight display zones and explore layouts for planning and training.
+
+**1,647 product-location records** · Unity WebGL · Python · C#
+
+[Repository](https://github.com/DiazIturbe/retail-digital-twin-platform) · [WebGL demo](https://diaziturbe.github.io/retail-digital-twin-platform/) · [Video walkthrough](https://www.youtube.com/watch?v=wC4Yr8rvEIE)
+
+---
+
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DiazIturbe/retail-performance-reporting-platform"><img src="https://raw.githubusercontent.com/DiazIturbe/retail-performance-reporting-platform/main/assets/readme/KPI_Reporting_Platform_header_B.png" alt="Store Performance Reporting Platform" width="100%"></a>
+<h3>Store Performance Reporting Platform</h3>
+<p><strong>45 minutes → 5 minutes</strong></p>
+<p>Transforms Tableau exports into KPI dashboards and HTML and Excel reports for weekly merchandising decisions.</p>
+<p>Python · Streamlit · Pandas · Tableau</p>
+<a href="https://github.com/DiazIturbe/retail-performance-reporting-platform">Repository</a> · <a href="https://retail-performance-reporting.streamlit.app/">Live app</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DiazIturbe/pos-option-count-app"><img src="https://raw.githubusercontent.com/DiazIturbe/pos-option-count-app/main/assets/readme/hero_image.jpg" alt="POS Option Count Automation" width="100%"></a>
+<h3>POS Option Count Automation</h3>
+<p><strong>5 hours → 30 minutes</strong></p>
+<p>Reconciles POS expectations with floor barcode scans and prioritizes missing and unexpected products for store teams.</p>
+<p>Python · Streamlit · Pandas · Excel</p>
+<a href="https://github.com/DiazIturbe/pos-option-count-app">Repository</a> · <a href="https://pos-option-count-app-yryunnktg2cxgfm3bh6ysf.streamlit.app/">Live app</a>
+</td>
+</tr>
+</table>
+
+### HVAC Analytics Capstone
+
+Award-winning Langara College capstone with Prism Engineering and Facilities. The team analyzed five air handling units and 117 zones, developed monitoring dashboards and explored 15-minute temperature forecasting.
+
+Python · Machine learning · Tableau · [Portfolio](https://impactomex.wixsite.com/eportfolio)
+
+---
+
+## Professional focus
+
+| Area | Experience |
+| --- | --- |
+| Strategy and policy | Strategic planning, transparency, public policy and stakeholder coordination |
+| Business transformation | Process improvement, digital innovation and operational planning |
+| Retail operations | Visual merchandising, inventory execution and performance reporting |
+| Data and technology | Analytics, automation, interactive visualization and decision support |
+
+At INAI, I coordinated multidisciplinary work on transparency services and contributed to the redesign of Mexico’s National Transparency Platform.
+
+## Technology
+
+Python · SQL · Pandas · Streamlit · Tableau · Power BI · Unity · C# · Git
+
+## Connect
+
+[Portfolio](https://impactomex.wixsite.com/eportfolio) · [LinkedIn](https://www.linkedin.com/in/diaziturbe)
