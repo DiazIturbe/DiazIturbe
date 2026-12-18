@@ -14,7 +14,9 @@ I connect strategic planning, public policy and operational analytics to build p
 
 ### Retail Digital Twin Platform
 
-<img src="./retail-digital-twin-hero.png" alt="Illustration of a retail store transitioning into a spatial digital twin" width="100%">
+<p align="center">
+<img src="./retail-digital-twin-rounded.png" alt="Retail store transitioning into a spatial digital twin" width="640">
+</p>
 
 **How can store teams visualize merchandising decisions before changing the physical floor?**
 
@@ -31,7 +33,7 @@ An interactive Unity WebGL prototype connecting product and location metadata to
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DiazIturbe/retail-performance-reporting-platform"><img src="https://raw.githubusercontent.com/DiazIturbe/retail-performance-reporting-platform/main/assets/readme/KPI_Reporting_Platform_header_B.png" alt="Store Performance Reporting Platform" width="100%"></a>
+<a href="https://github.com/DiazIturbe/retail-performance-reporting-platform"><img src="./kpi-reporting-rounded.png" alt="Store Performance Reporting Platform" width="100%"></a>
 <h3>Store Performance Reporting Platform</h3>
 <p><strong>45 minutes → 5 minutes</strong></p>
 <p>Transforms Tableau exports into KPI dashboards and HTML and Excel reports for weekly merchandising decisions.</p>
@@ -39,7 +41,7 @@ An interactive Unity WebGL prototype connecting product and location metadata to
 <a href="https://github.com/DiazIturbe/retail-performance-reporting-platform">Repository</a> · <a href="https://retail-performance-reporting.streamlit.app/">Live app</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DiazIturbe/pos-option-count-app"><img src="https://raw.githubusercontent.com/DiazIturbe/pos-option-count-app/main/assets/readme/hero_image.jpg" alt="POS Option Count Automation" width="100%"></a>
+<a href="https://github.com/DiazIturbe/pos-option-count-app"><img src="./pos-option-count-rounded.png" alt="POS Option Count Automation" width="100%"></a>
 <h3>POS Option Count Automation</h3>
 <p><strong>5 hours → 30 minutes</strong></p>
 <p>Reconciles POS expectations with floor barcode scans and prioritizes missing and unexpected products for store teams.</p>
@@ -48,6 +50,16 @@ An interactive Unity WebGL prototype connecting product and location metadata to
 </td>
 </tr>
 </table>
+
+### BOH Location Manager
+
+<p align="center">
+<img src="./location-manager-cover.png" alt="Stockroom shelving with a highlighted compartment and barcode scanner" width="480">
+</p>
+
+A stockroom location tool that maps compartments, records barcode scans and helps teams find products for replenishment.
+
+Python · Streamlit · SQLite
 
 ### HVAC Analytics Capstone
 
