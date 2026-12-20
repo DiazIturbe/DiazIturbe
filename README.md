@@ -51,15 +51,19 @@ An interactive Unity WebGL prototype connecting product and location metadata to
 </tr>
 </table>
 
-### BOH Location Manager
+### Merchandise Location Manager
 
 <p align="center">
-<img src="./location-manager-cover.png" alt="Stockroom shelving with a highlighted compartment and barcode scanner" width="480">
+  <a href="https://github.com/DiazIturbe/boh-location-manager-web"><img src="./location-manager-cover.png" alt="Stockroom shelving with a highlighted compartment and barcode scanner" width="480"></a>
 </p>
 
-A stockroom location tool that maps compartments, records barcode scans and helps teams find products for replenishment.
+**Approximately 500 original stockroom compartments · BOH & FOH spatial inventory control**
 
-Python · Streamlit · SQLite
+Connects barcode scans and product metadata to precise storage locations across the stockroom and sales floor. Interactive maps, product search and collection planning support replenishment, merchandise organization and operational decision-making.
+
+Python · Streamlit · PostgreSQL · Supabase
+
+[Repository](https://github.com/DiazIturbe/boh-location-manager-web) · [Video demonstration](https://canva.link/jik269butenc0w3)
 
 ### HVAC Analytics Capstone
 
@@ -82,7 +86,7 @@ At INAI, I coordinated multidisciplinary work on transparency services and contr
 
 ## Technology
 
-**Data & Automation** · Python · SQL · Pandas · Streamlit
+**Data & Automation** · Python · SQL · Pandas · Streamlit · PostgreSQL
 
 **Analytics & Visualization** · Tableau · Power BI
 
