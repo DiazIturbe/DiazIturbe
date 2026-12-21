@@ -4,27 +4,9 @@
 
 </div>
 
-I connect strategic planning, public policy and operational analytics to build practical decision-support tools. My experience spans transparency services at Mexico’s INAI, retail operations and digital innovation.
+I combine strategic planning, public policy and retail operations with data analytics, automation and interactive visualization to build practical decision-support tools. My experience spans public-sector digital innovation at Mexico’s INAI and deployed operational systems for retail teams.
 
 [Portfolio](https://impactomex.wixsite.com/eportfolio) · [LinkedIn](https://www.linkedin.com/in/diaziturbe) · Vancouver, BC
-
----
-
-## Flagship project
-
-### Retail Digital Twin Platform
-
-<p align="center">
-<img src="./retail-digital-twin-rounded.png" alt="Retail store transitioning into a spatial digital twin" width="640">
-</p>
-
-**How can store teams visualize merchandising decisions before changing the physical floor?**
-
-An interactive Unity WebGL prototype connecting product and location metadata to a navigable 3D store. Teams can search for products, highlight display zones and explore layouts for planning and training.
-
-**1,647 product-location records** · Unity WebGL · Python · C#
-
-[Repository](https://github.com/DiazIturbe/retail-digital-twin-platform) · [WebGL demo](https://diaziturbe.github.io/retail-digital-twin-platform/) · [Video walkthrough](https://www.youtube.com/watch?v=wC4Yr8rvEIE)
 
 ---
 
@@ -33,41 +15,51 @@ An interactive Unity WebGL prototype connecting product and location metadata to
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DiazIturbe/retail-performance-reporting-platform"><img src="./kpi-reporting-rounded.png" alt="Store Performance Reporting Platform" width="100%"></a>
+<h3>Retail Digital Twin Platform</h3>
+<a href="https://github.com/DiazIturbe/retail-digital-twin-platform"><img src="./retail-digital-twin-rounded.png" alt="Interactive retail digital twin" width="100%"></a>
+<p><strong>Flagship · 1,647 product-location records</strong></p>
+<p>Explore a real store in 3D, locate products, highlight merchandising zones and evaluate layout decisions before changing the physical floor.</p>
+<p>Unity WebGL · C# · Python</p>
+<a href="https://github.com/DiazIturbe/retail-digital-twin-platform">Repository</a> · <a href="https://diaziturbe.github.io/retail-digital-twin-platform/">WebGL demo</a> · <a href="https://www.youtube.com/watch?v=wC4Yr8rvEIE">Video</a>
+</td>
+<td width="50%" valign="top">
+<h3>Merchandise Location Manager</h3>
+<a href="https://github.com/DiazIturbe/boh-location-manager-web"><img src="./location-manager-cover.png" alt="Merchandise Location Manager — interactive inventory location control" width="100%"></a>
+<p><strong>660+ active storage locations and containers</strong></p>
+<p>Connects barcode scans to precise stockroom and sales-floor positions, supporting product search, replenishment, collection planning and auditable location updates.</p>
+<p>Python · Streamlit · PostgreSQL · Supabase</p>
+<a href="https://github.com/DiazIturbe/boh-location-manager-web">Repository</a> · <a href="https://youtu.be/XNG24f9ghz8">Video</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>Store Performance Reporting Platform</h3>
-<p><strong>45 minutes → 5 minutes</strong></p>
-<p>Transforms Tableau exports into KPI dashboards and HTML and Excel reports for weekly merchandising decisions.</p>
+<a href="https://github.com/DiazIturbe/retail-performance-reporting-platform"><img src="./kpi-reporting-rounded.png" alt="Store Performance Reporting Platform" width="100%"></a>
+<p><strong>45 min → 5 min reporting time</strong></p>
+<p>Automates the transformation of Tableau exports into KPI dashboards, interactive HTML reports and Excel reporting packages for retail decision-making.</p>
 <p>Python · Streamlit · Pandas · Tableau</p>
 <a href="https://github.com/DiazIturbe/retail-performance-reporting-platform">Repository</a> · <a href="https://retail-performance-reporting.streamlit.app/">Live app</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DiazIturbe/pos-option-count-app"><img src="./pos-option-count-rounded.png" alt="POS Option Count Automation" width="100%"></a>
-<h3>POS Option Count Automation</h3>
-<p><strong>5 hours → 30 minutes</strong></p>
-<p>Reconciles POS expectations with floor barcode scans and prioritizes missing and unexpected products for store teams.</p>
+<h3>Floor Inventory Validation Platform</h3>
+<a href="https://github.com/DiazIturbe/pos-option-count-app"><img src="./pos-option-count-rounded.png" alt="Floor Inventory Validation Platform" width="100%"></a>
+<p><strong>5 h → 30 min inventory validation</strong></p>
+<p>Reconciles POS expectations with floor barcode scans, identifies missing and unexpected products, and generates actionable exception reports.</p>
 <p>Python · Streamlit · Pandas · Excel</p>
 <a href="https://github.com/DiazIturbe/pos-option-count-app">Repository</a> · <a href="https://pos-option-count-app-yryunnktg2cxgfm3bh6ysf.streamlit.app/">Live app</a>
 </td>
 </tr>
 </table>
 
-### Merchandise Location Manager
+---
 
-<p align="center">
-  <a href="https://github.com/DiazIturbe/boh-location-manager-web"><img src="./location-manager-cover.png" alt="Stockroom shelving with a highlighted compartment and barcode scanner" width="480"></a>
-</p>
-
-**Approximately 500 original stockroom compartments · BOH & FOH spatial inventory control**
-
-Connects barcode scans and product metadata to precise storage locations across the stockroom and sales floor. Interactive maps, product search and collection planning support replenishment, merchandise organization and operational decision-making.
-
-Python · Streamlit · PostgreSQL · Supabase
-
-[Repository](https://github.com/DiazIturbe/boh-location-manager-web) · [Video demonstration](https://canva.link/jik269butenc0w3)
+## Applied research
 
 ### HVAC Analytics Capstone
 
-Award-winning Langara College capstone with Prism Engineering and Facilities. The team analyzed five air handling units and 117 zones, developed monitoring dashboards and explored 15-minute temperature forecasting.
+**Award-winning applied research · 5 air handling units · 117 building zones**
+
+Developed with Langara College, Prism Engineering and Facilities to support building performance monitoring and explore 15-minute temperature forecasting using machine learning.
 
 Python · Machine learning · Tableau · [Portfolio](https://impactomex.wixsite.com/eportfolio)
 
@@ -86,7 +78,9 @@ At INAI, I coordinated multidisciplinary work on transparency services and contr
 
 ## Technology
 
-**Data & Automation** · Python · SQL · Pandas · Streamlit · PostgreSQL
+**Data & Automation** · Python · SQL · Pandas · Streamlit
+
+**Data & Cloud Platforms** · PostgreSQL · Supabase
 
 **Analytics & Visualization** · Tableau · Power BI
 
