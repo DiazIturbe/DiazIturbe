@@ -51,17 +51,20 @@ I combine strategic planning, public policy and retail operations with data anal
 </tr>
 </table>
 
----
-
-## Applied research
-
-### HVAC Analytics Capstone
-
-**Award-winning applied research · 5 air handling units · 117 building zones**
-
-Developed with Langara College, Prism Engineering and Facilities to support building performance monitoring and explore 15-minute temperature forecasting using machine learning.
-
-Python · Machine learning · Tableau · [Portfolio](https://impactomex.wixsite.com/eportfolio)
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/DiazIturbe/hvac-energy-analytics"><img src="https://github.com/DiazIturbe/hvac-energy-analytics/blob/main/assets/readme/hvac-hero.png?raw=true" alt="HVAC Energy Analytics — architectural visualization" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<h3>HVAC Energy Analytics &amp; Predictive Intelligence</h3>
+<p><strong>Award-winning research · 5 AHUs · 117 building zones</strong></p>
+<p>Collaborative applied research with Langara College, Facilities and Prism Engineering, combining spatial HVAC monitoring with 15-minute supply-air temperature forecasting. My contributions include Tableau dashboard development, building heatmaps, visualization design and collaborative CNN–LSTM modelling.</p>
+<p>Tableau · Python · PostgreSQL · Machine Learning</p>
+<a href="https://github.com/DiazIturbe/hvac-energy-analytics">Repository</a> · <a href="https://youtu.be/9vXKoMCCj0o">Project video</a> · <a href="https://youtu.be/Hm_bfI5oNlw">Dashboard demo</a> · <a href="https://ai4hvac.notion.site/#1e0d0293edbb8026aad7f24fa25f3267">Research website</a>
+</td>
+</tr>
+</table>
 
 ---
 
